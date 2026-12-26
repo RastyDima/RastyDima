@@ -27,11 +27,15 @@
 | [VeloxRust](https://github.com/RastyDima/VeloxRust) | Native Minecraft launcher built with Rust and Tauri v2 |
 | [CraftPortal](https://github.com/RastyDima/CraftPortal) | Minecraft launcher project |
 
-## 📊 GitHub stats
+## 📊 GitHub Statistics
 
 <div align="center">
 
-![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RastyDima&theme=github_dark)
-![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RastyDima&theme=github_dark)
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RastyDima&theme=github_dark" alt="GitHub statistics" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RastyDima&theme=github_dark" alt="Most used languages" />
+
+<br />
+
+<img width="72%" src="https://github-readme-streak-stats.herokuapp.com/?user=RastyDima&theme=github-dark-blue&hide_border=true&background=0D1117&ring=FFB86C&fire=FFB86C&currStreakLabel=FFB86C" alt="GitHub contribution streak" />
 
 </div>
