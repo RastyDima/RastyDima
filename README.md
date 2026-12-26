@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="profile-banner.svg" width="100%" alt="RastyDima — Minecraft tools, Rust and web projects" />
+
 # Hey, I'm Dima 👋
 
 ### I build Minecraft tools, launchers, and web projects.
@@ -11,6 +13,16 @@
 </div>
 
 ---
+
+## 🧭 Currently building
+
+<div align="center">
+
+<a href="https://github.com/RastyDima/VeloxRust"><img src="https://img.shields.io/badge/IN%20PROGRESS-VeloxRust-7C5CFC?style=for-the-badge&logo=rust&logoColor=white" alt="Currently building VeloxRust" /></a>
+
+<p>A native Minecraft launcher built with Rust and Tauri v2.</p>
+
+</div>
 
 ## 🛠️ Tools I use
 
