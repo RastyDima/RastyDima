@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile-banner.svg" width="100%" alt="RastyDima — Minecraft tools, Rust and web projects" />
+<img src="profile-banner-minimal.svg" width="100%" alt="RastyDima — Rust and Minecraft" />
 
 # Hey, I'm Dima 👋
 
