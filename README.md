@@ -15,7 +15,7 @@
 
 <div align="center">
 
-![Tools and languages](https://skillicons.dev/icons?i=rust,tauri,js,ts,html,css,py)
+![Tools and languages](https://skillicons.dev/icons?i=rust,tauri,js,ts,html,css,py,vim)
 <img src="pascal.svg" height="48" alt="Pascal" />
 
 </div>
@@ -26,14 +26,12 @@
 | --- | --- |
 | [VeloxRust](https://github.com/RastyDima/VeloxRust) | Native Minecraft launcher built with Rust and Tauri v2 |
 | [CraftPortal](https://github.com/RastyDima/CraftPortal) | Minecraft launcher project |
-| [CS2 Mirage Quiz](https://github.com/RastyDima/cs2-mirage-quiz) | A quiz project about the Mirage map in CS2 |
-| [Steam Hours Cloud](https://github.com/RastyDima/steam-hours-cloud) | Steam hours project |
 
 ## 📊 GitHub stats
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=RastyDima&show_icons=true&theme=transparent&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RastyDima&layout=compact&theme=transparent&hide_border=true)
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RastyDima&theme=github_dark)
+![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RastyDima&theme=github_dark)
 
 </div>
