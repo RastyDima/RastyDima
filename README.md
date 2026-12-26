@@ -6,6 +6,7 @@
 
 [![VeloxRust](https://img.shields.io/badge/Featured%20project-VeloxRust-8A2BE2?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/RastyDima/VeloxRust)
 [![CraftPortal](https://img.shields.io/badge/Minecraft-CraftPortal-2ea44f?style=for-the-badge&logo=minecraft&logoColor=white)](https://github.com/RastyDima/CraftPortal)
+[![Telegram @ketrano](https://img.shields.io/badge/Telegram-%40ketrano-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ketrano)
 
 </div>
 
@@ -22,10 +23,24 @@
 
 ## 🚀 Featured projects
 
-| Project | What it is |
-| --- | --- |
-| [VeloxRust](https://github.com/RastyDima/VeloxRust) | Native Minecraft launcher built with Rust and Tauri v2 |
-| [CraftPortal](https://github.com/RastyDima/CraftPortal) | Minecraft launcher project |
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <h3><a href="https://github.com/RastyDima/VeloxRust">🦀 VeloxRust</a></h3>
+      <p>Native Minecraft launcher built with Rust and Tauri v2.</p>
+      <a href="https://github.com/RastyDima/VeloxRust"><img src="https://img.shields.io/badge/Explore%20project-7C5CFC?style=for-the-badge&logo=github&logoColor=white" alt="Explore VeloxRust" /></a>
+    </td>
+    <td align="center" width="50%">
+      <h3><a href="https://github.com/RastyDima/CraftPortal">⛏️ CraftPortal</a></h3>
+      <p>Minecraft launcher project.</p>
+      <a href="https://github.com/RastyDima/CraftPortal"><img src="https://img.shields.io/badge/Explore%20project-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="Explore CraftPortal" /></a>
+    </td>
+  </tr>
+</table>
+
+</div>
 
 ## 📊 GitHub Statistics
 
