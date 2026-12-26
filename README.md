@@ -15,7 +15,8 @@
 
 <div align="center">
 
-![Tools and languages](https://skillicons.dev/icons?i=rust,tauri,js,ts,html,css)
+![Tools and languages](https://skillicons.dev/icons?i=rust,tauri,js,ts,html,css,py)
+<img src="pascal.svg" height="48" alt="Pascal" />
 
 </div>
 
