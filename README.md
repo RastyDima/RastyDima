@@ -32,7 +32,7 @@
 <div align="center">
 
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RastyDima&theme=github_dark" alt="GitHub statistics" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RastyDima&theme=github_dark" alt="Most used languages" />
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=RastyDima&layout=compact&langs_count=6&theme=transparent&hide_border=true" alt="Top languages" />
 
 <br />
 
